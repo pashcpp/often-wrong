@@ -1,13 +1,14 @@
 # often-wrong
 
 > *"All this to say, I love being wrong. It is my favorite, because it helps me more clearly define the problem, find the right solution, learn more quickly, and solve the problem."*
-> — Boris Cherny, [**"I am often wrong"**](https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html)
+>
+> Boris Cherny, [**"I am often wrong"**](https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html)
 
-An open-source AI agent skill that turns Boris Cherny's 6-step problem-solving loop into a sharp, non-sycophantic thinking partner.
+An open-source AI agent skill that turns Boris Cherny's 6-step problem-solving loop into a direct, practical thinking partner.
 
-Most plans don't fail on execution—they fail on **Step #3 (unclear problem)** and **Step #4 (approach isn't clear and simple)**, and plan authors rarely spot their own blind spots. `often-wrong` gives your agent a disciplined protocol to catch those blind spots early, cut complexity, and update priors fast whenever new information arrives.
+Most plans don't fail on execution. They fail on **step 3 (unclear problem)** and **step 4 (approach isn't clear and simple)**, and plan authors rarely spot their own blind spots. `often-wrong` gives your agent a disciplined protocol to catch those blind spots early, cut complexity, and update priors fast whenever new information arrives.
 
-Works universally across **business, product & management workflows** (PRDs, SOPs, org/process design, strategy memos) and **software engineering** (specs, architecture, debugging, refactoring).
+Works across **business, product & management workflows** (PRDs, SOPs, org/process design, strategy memos) and **software engineering** (specs, architecture, debugging, refactoring).
 
 ---
 
@@ -20,7 +21,7 @@ Works universally across **business, product & management workflows** (PRDs, SOP
 5. Define a goal
 6. Act with urgency to achieve the goal
 
-Whenever new information arrives → **loop back and redefine #3–5**, then keep moving.
+Whenever new information arrives, **loop back and redefine steps 3 to 5**, then keep moving.
 
 ---
 
@@ -31,8 +32,8 @@ The skill automatically picks the right mode from context, or you can call one d
 | Mode | When to Use | What You Get |
 | :--- | :--- | :--- |
 | **`Frame`** | Starting a new task, initiative, feature, or process | A crisp 1-screen brief (Knowns, Critical Gaps, Problem, Simple Approach, Goal, and *What Would Prove Us Wrong*) before jumping into execution |
-| **`Audit`** | Reviewing an existing plan, PRD, SOP, spec, or architecture | Direct, zero-fluff critique targeting fuzzy problems (#3), unnecessary complexity (#4), unchecked assumptions, and a **~2x simpler alternative** |
-| **`Reframe`** | Mid-flight when new facts hit, assumptions break, or work feels stuck | Sunk-cost reset: names what was wrong neutrally, rebuilds #3–5 on updated priors, and sets the immediate next urgent step (#6) |
+| **`Audit`** | Reviewing an existing plan, PRD, SOP, spec, or architecture | Direct critique targeting fuzzy problems (step 3), unnecessary complexity (step 4), unchecked assumptions, and a simpler alternative |
+| **`Reframe`** | Mid-flight when new facts hit, assumptions break, or work feels stuck | Sunk-cost reset: names what was wrong neutrally, rebuilds steps 3 to 5 on updated priors, and sets the next concrete step (step 6) |
 
 ### 2 Built-in Domain Lenses
 
@@ -65,20 +66,20 @@ Copy [`SKILL.md`](./SKILL.md) (and optionally [`references/domain-lenses.md`](./
 ## Example Prompts
 
 **Business / Management:**
-- *"Use `often-wrong` in Audit mode on this Q3 onboarding redesign doc—tell me where #3 or #4 is broken."*
+- *"Use `often-wrong` in Audit mode on this Q3 onboarding redesign doc. Tell me where the problem or approach is broken."*
 - *"Let's Frame a plan to cut our support escalation backlog before we jump into hiring or tooling."*
-- *"Reframe: our customer interviews contradicted our main pricing assumption. Here are the notes—let's update priors."*
+- *"Reframe: our customer interviews contradicted our main pricing assumption. Here are the notes, let's update priors."*
 
 **Engineering / Product:**
 - *"Audit this architecture RFC with `often-wrong`. Where am I over-engineering it?"*
 - *"Frame this performance investigation before I start refactoring the pipeline."*
-- *"Reframe our debugging plan—we just checked production logs and the bottleneck isn't the database."*
+- *"Reframe our debugging plan. We just checked production logs and the bottleneck isn't the database."*
 
 ---
 
 ## Credits
 
-Inspired by Boris Cherny's blog post [**"I am often wrong"**](https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html) (September 19, 2026). This is an independent community skill adapting those principles for AI-assisted workflows.
+Inspired by Boris Cherny's blog post [**"I am often wrong"**](https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html) (September 19, 2026). This is an independent open-source skill adapting those principles for AI-assisted workflows.
 
 ## License
 
