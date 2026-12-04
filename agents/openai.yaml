@@ -1,0 +1,5 @@
+interface:
+  display_name: "Often Wrong"
+  short_description: "Frame, audit, or reframe plans"
+policy:
+  allow_implicit_invocation: false
